@@ -30,7 +30,7 @@ The positions of dungeons are decided upon much later in the world generation pr
 
 ### What color is the biome I'm looking for?
 
-Some of the good AMIDST users have made a [biome color legend](biomecolors).
+Some of the good AMIDST users have made a [biome color legend](wiki/biomecolors).
 Note that in AMIDST 3.5 and onwards you will be able to define your own biome
 colors, e.g., to make one particular biome stand out more.
 
