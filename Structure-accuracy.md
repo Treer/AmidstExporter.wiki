@@ -61,7 +61,7 @@ The original location list contains 199 monuments. So 8.5% have changed:
 ## Villages
 The change to villages uses a heuristic to eliminate villages that are unlikely to spawn, hopefully there's enough data here to judge whether you want to use it. AmidstExporter is using this heuristic as of v1.35, I'll see how it goes.
 
-The original location list contains 233 villages. No villages are added as the heuristic only eliminates villages.
+The original location list contains 233 villages, and 40 of them are removed in the new version &mdash; or about 17%. No villages are added as the heuristic only eliminates villages.
 
 ### Removed in new version
     Village,         -9616,  6304
@@ -156,4 +156,27 @@ I have not checked every village removed by the heuristic, but I have found the 
     Village,         -9472, -5392
 
 
-### Villages I have confirmed do not exist in the game which are not eliminated by the heuristic
+### Other misc village info for this seed
+
+I may as well keep all this data in one place.
+
+Villages I have found which do not exist in the game, and which are not eliminated by the heuristic:
+ 
+    DesertVillage,    6736, -8960
+    SavannahVillage,  -272, -7872
+    SavannahVillage,  2272,  6288
+    SavannahVillage,  6736, -8624
+    Village,          2160, -9520
+    Village,          2576,  3696
+    Village,          2912,  2080
+    Village,          4448,  6368
+    Village,         -5888,  4784
+    Village,         -7952, -9424
+
+Villages known to exist in the game (and not eliminated)
+
+    DesertVillage,   -5952,  3936
+    SavannahVillage,  2672,  6272
+    Village,          2672, -5424
+    Village,             0, -7424
+    Village,          3376, -3504
