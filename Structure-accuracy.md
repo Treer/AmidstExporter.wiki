@@ -59,3 +59,48 @@ The original location list contains 199 monuments. So 8.5% have changed:
 
 
 ## Villages
+The change to villages uses a heuristic to eliminate villages that are unlikely to spawn, hopefully there's enough data here to judge whether you want to use it. AmidstExporter is using this heuristic as of v1.35, I'll see how it goes.
+
+The original location list contains 233 villages. No villages are added as the heuristic only eliminates villages.
+
+### Removed in new version
+    Village,         -9616,  6304
+    Village,         -9472, -5392
+    Village,         -9024, -9424
+    DesertVillage,   -7072, -8576
+    Village,         -6656,  3824
+    DesertVillage,   -6624, -8960
+    Village,         -6480,  8880
+    SavannahVillage, -6352, -8144
+    Village,         -5856, -3472
+    Village,         -5584,  -160
+    Village,         -5376,  9808
+    SavannahVillage, -5008, -8000
+    Village,         -4800,   816
+    DesertVillage,   -3968, -1344
+    DesertVillage,   -3056, -2400
+    DesertVillage,   -2896, -8992
+    Village,         -2368,  2624
+    Village,         -2288,  1392
+    DesertVillage,   -1008,  -944
+    DesertVillage,    -832,  -192
+    Village,           224, -4256
+    DesertVillage,     592,  -688
+    SavannahVillage,   800, -7600
+    DesertVillage,    1648, -9568
+    Village,          2080,  2112
+    SavannahVillage,  2144,  1104
+    DesertVillage,    2176,    80
+    Village,          2352,  2896
+    SavannahVillage,  3088,  6448
+    Village,          3232,  2384
+    DesertVillage,    3280, -5440
+    Village,          3344,  5440
+    Village,          3744,  5456
+    Village,          5120,  5632
+    Village,          6800,  4272
+    Village,          7248, -7136
+    DesertVillage,    7296, -9152
+    DesertVillage,    9216, -9392
+    DesertVillage,    9872, -2224
+    Village,          9968, -9216
