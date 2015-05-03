@@ -15,7 +15,7 @@ The seed being used is -1364077613 (raised by BigAlanM, it was [the only confirm
 We can't export location lists with proper Amidst, but you can view what Amidst displays at locations listed on this page, and create a creative-mode Minecraft game of seed -1364077613 to teleport to any locations needing checking.
 
 ## Temples and witch huts
-The original location list contains 139 temples and witch huts, so 7% have changed (depending on how you want to calculate it)
+The original location list contains 139 temples and witch huts, so 7% have changed (depending on how you want to calculate it):
 
 ### Removed in new version
     DesertTemple,    -4560, -1824
@@ -34,5 +34,28 @@ You'll notice the two witch huts aren't really new, rather previously listed as 
     WitchHut,         8016,  3760
 
 ## Ocean Monuments
+The original location list contains 199 monuments. So 8.5% have changed:
+
+### Removed in new version
+    SeaMonster,      -7968, -7296
+    SeaMonster,      -6912,  7904
+    SeaMonster,      -6544,  5328
+    SeaMonster,      -5440, -3824
+    SeaMonster,      -5376, -4912
+    SeaMonster,      -4768,  4784
+    SeaMonster,        688,  8016
+    SeaMonster,       2880, -8352
+    SeaMonster,       3824,  4432
+    SeaMonster,       4368,  7456
+    SeaMonster,       6448,  1312
+    SeaMonster,       7936,  7680
+
+### Added in new version
+    SeaMonster,      -5856, -8528
+    SeaMonster,       5872, -5456
+    SeaMonster,      -6032,  -800
+    SeaMonster,        304,    32
+    SeaMonster,       2736,  9920
+
 
 ## Villages
