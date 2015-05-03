@@ -18,7 +18,8 @@ I've made several changes to increase the accuracy of structures shown by Amidst
     WitchHut,         6992,  -384
 
 ### Added in new version
-You'll notice the two witch huts aren't new so much as previously listed as DesertTemples.
+You'll notice the two witch huts aren't really new, rather previously listed as DesertTemples.
+
     DesertTemple,    -1952,  4400
     DesertTemple,    -1712,  6304
     WitchHut,         7872, -9216
