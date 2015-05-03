@@ -61,7 +61,7 @@ The original location list contains 199 monuments. So 8.5% have changed:
 ## Villages
 The change to villages uses a heuristic to eliminate villages that are unlikely to spawn, hopefully there's enough data here to judge whether you want to use it. AmidstExporter is using this heuristic as of v1.35, I'll see how it goes.
 
-The original location list contains 233 villages, and 40 of them are removed in the new version &mdash; or about 17%. No villages are added as the heuristic only eliminates villages.
+The original location list contains 233 villages, and 40 of them are removed in the new version &mdash; or about 17%. No villages are added as the heuristic only eliminates villages. At least 2 villages were removed which shouldn't have been.
 
 ### Removed in new version
     Village,         -9616,  6304
