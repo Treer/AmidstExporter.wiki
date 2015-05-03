@@ -5,7 +5,12 @@ I've made several changes to increase the accuracy of structures shown by Amidst
 * [1e49faa](https://github.com/Treer/AMIDST/commit/1e49faa9d8a09fbab400f7b09d53f0aaf7dff2c4) greatly improves village accuracy but with a cost (See [Village section](#villages) below), for this reason I've not created pull requests, but anyone who wants to can merge the changes.
 
 ## Method
+AmidstExporter can export location list files containing all the structures in a 20km square area. By diff'ing the location list file exported from an old version with a file produced by the latest version, we get the test data presented on this page.
 
+The seed being used is -1364077613 (raised by BigAlanM, it was [the only confirmed false-negative of an ocean Monument](http://www.minecraftforum.net/forums/minecraft-discussion/seeds/2278847-island-seed-ocean-monument-near-the-island)).
+
+* [[Raw original location list file]]
+* [[Raw latest location list file]]
 
 ## Temples and witch huts
 
