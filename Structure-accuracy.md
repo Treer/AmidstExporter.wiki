@@ -15,6 +15,7 @@ The seed being used is -1364077613 (raised by BigAlanM, it was [the only confirm
 We can't export location lists with proper Amidst, but you can view what Amidst displays at locations listed on this page, and create a creative-mode Minecraft game of seed -1364077613 to teleport to any locations needing checking.
 
 ## Temples and witch huts
+The original location list contains 139 temples and witch huts, so 7% have changed (depending on how you want to calculate it)
 
 ### Removed in new version
     DesertTemple,    -4560, -1824
