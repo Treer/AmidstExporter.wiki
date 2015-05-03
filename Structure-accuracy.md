@@ -112,3 +112,48 @@ I have not checked every village removed by the heuristic, but I have found the 
     SavannahVillage, -6352, -8144
 
 ### Villages I have confirmed do not exist in the game
+    DesertVillage,     592,  -688
+    DesertVillage,    -832,  -192
+    DesertVillage,    2176,    80
+    DesertVillage,    3280, -5440
+    DesertVillage,    9216, -9392
+    DesertVillage,    9872, -2224
+    DesertVillage,   -1008,  -944
+    DesertVillage,   -3056, -2400
+    DesertVillage,   -3968, -1344
+    SavannahVillage,   800, -7600
+    SavannahVillage,  2144,  1104
+    SavannahVillage,  3088,  6448
+    Village,           224, -4256
+    Village,          2080,  2112
+    Village,          2352,  2896
+    Village,          3744,  5456
+    Village,          6800,  4272
+    Village,         -2288,  1392
+    Village,         -2368,  2624
+    Village,         -4800,   816
+    Village,         -5584,  -160
+    Village,         -5856, -3472
+    Village,         -6656,  3824
+    Village,         -9024, -9424
+    Village,         -9616,  6304
+
+### Villages eliminated by the heuristic which I have not checked in the game
+    DesertVillage,    1648, -9568
+    DesertVillage,    7296, -9152
+    DesertVillage,   -2896, -8992
+    DesertVillage,   -6624, -8960
+    DesertVillage,   -7072, -8576
+    SavannahVillage, -5008, -8000
+    SavannahVillage, -6352, -8144
+    Village,          3232,  2384
+    Village,          3344,  5440
+    Village,          5120,  5632
+    Village,          7248, -7136
+    Village,          9968, -9216
+    Village,         -5376,  9808
+    Village,         -6480,  8880
+    Village,         -9472, -5392
+
+
+### Villages I have confirmed do not exist in the game which are not eliminated by the heuristic
