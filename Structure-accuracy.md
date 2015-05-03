@@ -12,6 +12,8 @@ The seed being used is -1364077613 (raised by BigAlanM, it was [the only confirm
 * [[Raw original location list file]]
 * [[Raw latest location list file]]
 
+We can't export location lists with proper Amidst, but you can view what Amidst displays at locations listed on this page, and create a creative-mode Minecraft game of seed -1364077613 to teleport to any locations needing checking.
+
 ## Temples and witch huts
 
 ### Removed in new version
