@@ -104,3 +104,11 @@ The original location list contains 233 villages. No villages are added as the h
     DesertVillage,    9216, -9392
     DesertVillage,    9872, -2224
     Village,          9968, -9216
+
+### False negatives
+I have not checked every village removed by the heuristic, but I have found the following villages that exist in the game which are removed by the heuristic (see the next section for how many of the villages I have checked).
+
+    SavannahVillage, -5008, -8000
+    SavannahVillage, -6352, -8144
+
+### Villages I have confirmed do not exist in the game
