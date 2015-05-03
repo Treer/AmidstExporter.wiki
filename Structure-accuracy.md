@@ -160,7 +160,7 @@ I have not checked every village removed by the heuristic, but I have found the 
 
 I may as well keep all this data in one place.
 
-Villages I have found which do not exist in the game, and which are not eliminated by the heuristic:
+Villages I have found which do not exist in the game, and which are not eliminated by the heuristic (false positives):
  
     DesertVillage,    6736, -8960
     SavannahVillage,  -272, -7872
@@ -173,7 +173,7 @@ Villages I have found which do not exist in the game, and which are not eliminat
     Village,         -5888,  4784
     Village,         -7952, -9424
 
-Villages known to exist in the game (and not eliminated)
+Villages known to exist in the game (and not eliminated by the heuristic)
 
     DesertVillage,   -5952,  3936
     SavannahVillage,  2672,  6272
