@@ -1,7 +1,7 @@
 # Structure accuracy
 I've made several changes to increase the accuracy of structures shown by AmidstExporter, this page provides information to help Amidst developers and others check these changes.
 
-* [3967e98](https://github.com/Treer/AMIDST/commit/3967e98d9b08eefef3c587777c1ca2411aba0541), [b7f4d26](https://github.com/Treer/AMIDST/commit/b7f4d2603fbd06f2a42fa8daaf8825bcd1cc0208), and [d837828](https://github.com/Treer/AMIDST/commit/d8378281ddf3b1a8bd3cf563d8895b22c1a9f24f) together fix temples and ocean monuments. The changes are included in [pull request 79](https://github.com/skiphs/AMIDST/pull/79) to the main Amidst branch.
+* [3967e98](https://github.com/Treer/AMIDST/commit/3967e98d9b08eefef3c587777c1ca2411aba0541), [b7f4d26](https://github.com/Treer/AMIDST/commit/b7f4d2603fbd06f2a42fa8daaf8825bcd1cc0208), and [d837828](https://github.com/Treer/AMIDST/commit/d8378281ddf3b1a8bd3cf563d8895b22c1a9f24f) together fix temples and ocean monuments. I've passed these improvments up to the main Amidst branch in [pull request 79](https://github.com/skiphs/AMIDST/pull/79).
 * [1e49faa](https://github.com/Treer/AMIDST/commit/1e49faa9d8a09fbab400f7b09d53f0aaf7dff2c4) greatly improves village accuracy but with a cost (See [Village section](#villages) below), for this reason I've not created pull requests, but anyone who wants to can merge the changes.
 
 ## Method
@@ -59,7 +59,7 @@ The original location list contains 199 monuments. So 8.5% have changed:
 
 
 ## Villages
-The change to villages uses a heuristic to eliminate villages that are unlikely to spawn, hopefully there's enough data here to judge whether you want to use it. AmidstExporter is using this heuristic as of v1.35, I'll see how it goes.
+The change to villages uses a heuristic [to eliminate villages that are unlikely to spawn](https://github.com/Treer/Amidst/blob/e35b4955e393680b180396a1262524768fcff8ce/src/amidst/map/layers/VillageLayer.java), hopefully there's enough data here to judge whether you want to use it. AmidstExporter is using this heuristic as of v1.35, I'll see how it goes.
 
 The original location list contains 233 villages, and 40 of them are removed in the new version &mdash; or about 17%. No villages are added as the heuristic only eliminates villages. At least 2 villages were removed which shouldn't have been.
 
