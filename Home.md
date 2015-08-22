@@ -18,6 +18,17 @@ At the point that AMIDST gets what it needs to produce a fast 2D map of the Mine
 Since all MineCraft worlds have three strongholds positioned in a triangle around coordinates 0,0 and they are underground and not dependent upon surface terrain, the AMIDST coordinates for these complexes are fairly accurate. 
 The position shown is for the stronghold complex NOT the portal room in that complex.
 
+## Command‐line options
+
+There are some extra options can be set with command‐line arguments:
+
+* `-history` — Sets the path and file‐name to seed history file.
+* `-log` — Sets the path and file‐name to the logging file.
+* `-mcpath` — Sets the path to the .minecraft directory.
+* `-mcjar` — Sets the path to the minecraft .jar
+* `-mcjson` — Sets the path to the minecraft .json
+* `-mclibs` — Sets the path to the libraries/ folder
+
 ## FAQ
 
 A lot of questions pop up over and over, this section is here to answer some of
