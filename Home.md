@@ -20,7 +20,7 @@ The position shown is for the stronghold complex NOT the portal room in that com
 
 ## Command‐line options
 
-There are some extra options can be set with command‐line arguments:
+There are some extra options which can be set with command‐line arguments:
 
 * `-history` — Sets the path and file‐name to seed history file.
 * `-log` — Sets the path and file‐name to the logging file.
